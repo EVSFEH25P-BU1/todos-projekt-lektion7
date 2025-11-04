@@ -1,0 +1,26 @@
+meta {
+  name: Update Todo Title
+  type: http
+  seq: 6
+}
+
+put {
+  url: http://localhost:3000/todos/:id/title
+  body: json
+  auth: inherit
+}
+
+params:path {
+  id: 9
+}
+
+body:json {
+  {
+    "title": "Deploy to web"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

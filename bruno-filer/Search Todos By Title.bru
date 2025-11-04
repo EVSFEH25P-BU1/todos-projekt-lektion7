@@ -1,0 +1,20 @@
+meta {
+  name: Search Todos By Title
+  type: http
+  seq: 6
+}
+
+get {
+  url: http://localhost:3000/todos/search-title?title=b
+  body: none
+  auth: inherit
+}
+
+params:query {
+  title: b
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

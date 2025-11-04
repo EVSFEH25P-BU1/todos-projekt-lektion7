@@ -1,0 +1,26 @@
+meta {
+  name: Update Todo Status
+  type: http
+  seq: 8
+}
+
+put {
+  url: http://localhost:3000/todos/:id/status
+  body: json
+  auth: inherit
+}
+
+params:path {
+  id: 9
+}
+
+body:json {
+  {
+    "status": "IN-PROGRESS"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

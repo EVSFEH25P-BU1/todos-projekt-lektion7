@@ -1,0 +1,23 @@
+meta {
+  name: Create Todo
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:3000/todos
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "title": "Handla",
+    "deadline": "2025-05"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
